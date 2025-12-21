@@ -1,0 +1,366 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Inter, Arial, sans-serif;
+}
+
+body {
+  color: white;
+  background: linear-gradient(-45deg, #0d0f1a, #13162b, #0f172a, #1b1f3a);
+  background-size: 400% 400%;
+  animation: bg 18s ease infinite;
+  scroll-padding-top: 80px;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* ANIMATED GRADIENT */
+@keyframes bg {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ================================
+   ABSTRACT GRADIENT BLOBS
+================================ */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  width: 520px;
+  height: 520px;
+  background: radial-gradient(
+    circle at center,
+    rgba(108, 99, 255, 0.35),
+    transparent 500%
+  );
+  filter: blur(120px);
+  z-index: -1;
+  animation: floatBlob 20s ease-in-out infinite;
+}
+
+body::before {
+  top: -120px;
+  left: -120px;
+}
+
+body::after {
+  bottom: -150px;
+  right: -150px;
+  animation-delay: 6s;
+}
+
+@keyframes floatBlob {
+  0% { transform: translate(0, 0); }
+  50% { transform: translate(60px, -40px); }
+  100% { transform: translate(0, 0); }
+}
+
+/* ================================
+   PARTICLES CANVAS
+================================ */
+#particles {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+/* ================================
+   INTRO SCREEN
+================================ */
+#intro {
+  position: fixed;
+  inset: 0;
+  background: #0d0f1a;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+  animation: introFade 1.6s ease forwards;
+}
+
+@keyframes introFade {
+  0% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; pointer-events: none; }
+}
+
+/* ================================
+   REVEAL ANIMATION (SMOOTH)
+================================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px) scale(0.98);
+  transition: all 0.8s cubic-bezier(.2,.8,.2,1);
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* ================================
+   LAYOUT
+================================ */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* Keep content above background */
+.hero,
+.section,
+.contact,
+.navbar,
+footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* ================================
+   NAVBAR
+================================ */
+.navbar {
+  background: rgba(10,12,20,.85);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.navbar a {
+  color: #ccc;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.nav-cta {
+  color: #6c63ff;
+  font-weight: bold;
+}
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* ================================
+   SECTIONS
+================================ */
+.hero,
+.section,
+.contact {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 48px;
+}
+
+.hero-actions {
+  margin-top: 30px;
+}
+
+.section-desc {
+  max-width: 650px;
+  margin: 15px auto;
+  opacity: .8;
+}
+
+/* ================================
+   BUTTONS
+================================ */
+.cta {
+  background: #6c63ff;
+  padding: 14px 36px;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+  margin-right: 10px;
+  transition: all 0.3s;
+}
+
+.cta:hover {
+  transform: scale(1.05);
+}
+
+.secondary {
+  color: #ccc;
+  text-decoration: none;
+}
+
+/* ================================
+   GRIDS & CARDS (GLASS)
+================================ */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.card {
+  background: rgba(27,31,58,0.75);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(108, 99, 255, 0.35);
+}
+
+/* ================================
+   PROCESS
+================================ */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+
+.step span {
+  font-size: 32px;
+  color: #6c63ff;
+}
+
+/* ================================
+   PRICING
+================================ */
+.price .amount {
+  font-size: 24px;
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+/* ================================
+   FORM
+================================ */
+.contact form {
+  max-width: 520px;
+  margin: auto;
+  display: grid;
+  gap: 15px;
+}
+
+input,
+textarea,
+select {
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+}
+
+button {
+  padding: 14px;
+  background: #6c63ff;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* ================================
+   FOOTER
+================================ */
+footer.footer {
+  background-color: #111;
+  color: #fff;
+  padding: 60px 20px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-brand h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.footer-brand p {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  gap: 40px;
+}
+
+.footer-column h4 {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.footer-column a {
+  display: block;
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 8px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-column a:hover {
+  color: #6c63ff;
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+}
+
+/* ================================
+   MOBILE
+================================ */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .navbar nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: rgba(10,12,20,.95);
+    width: 200px;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .navbar nav.show {
+    display: flex;
+  }
+}

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>City Fall Interactives | Professional Web Agency</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="City Fall Interactives builds professional, high-conversion websites for businesses and startups.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- INTRO LOADING POPUP -->
+<div id="intro">
+  <h1>City Fall Interactives</h1>
+  <p>Designing the Future of the Web</p>
+</div>
+
+<!-- PARTICLES BACKGROUND -->
+<canvas id="particles"></canvas>
+
+<!-- NAVBAR -->
+<header class="navbar reveal">
+  <div class="container nav-inner">
+    <h1 class="logo">City Fall Interactives</h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#process">Process</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#quote" class="nav-cta">Get Quote</a>
+    </nav>
+    <div class="hamburger"></div>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero reveal">
+  <div class="container">
+    <h2>Websites That Build Trust & Drive Growth</h2>
+    <p>We help businesses, startups, and creators build modern websites that look professional, load fast, and convert visitors into customers.</p>
+    <div class="hero-actions">
+      <a href="#quote" class="cta">Start Your Project</a>
+      <a href="#services" class="secondary">Explore Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section reveal">
+  <div class="container">
+    <h2>Our Services</h2>
+    <p class="section-desc">Full-stack web solutions tailored to your business goals.</p>
+    <div class="grid">
+      <div class="card"><h3>Business Websites</h3><p>Professional multi-page websites designed to establish credibility.</p></div>
+      <div class="card"><h3>Landing Pages</h3><p>High-conversion landing pages optimized for leads and sales.</p></div>
+      <div class="card"><h3>E-Commerce</h3><p>Online stores with secure payments and smooth checkout experiences.</p></div>
+      <div class="card"><h3>Web Applications</h3><p>Custom web apps with scalable architecture and clean UI.</p></div>
+      <div class="card"><h3>UI / UX Design</h3><p>Modern designs focused on usability and user experience.</p></div>
+      <div class="card"><h3>Maintenance & Support</h3><p>Ongoing updates, security checks, and performance optimization.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why" class="section dark reveal">
+  <div class="container">
+    <h2>Why Choose City Fall Interactives?</h2>
+    <div class="grid">
+      <div class="card">🚀 Conversion-focused design</div>
+      <div class="card">⚡ Fast & optimized performance</div>
+      <div class="card">📱 Fully responsive on all devices</div>
+      <div class="card">💼 Professional communication</div>
+      <div class="card">📈 Scalable solutions</div>
+      <div class="card">🔒 Secure & reliable builds</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="section reveal">
+  <div class="container">
+    <h2>Our Process</h2>
+    <div class="steps">
+      <div class="step"><span>01</span><h3>Discovery</h3><p>Understanding your goals, brand, and audience.</p></div>
+      <div class="step"><span>02</span><h3>Design</h3><p>Creating a modern and intuitive user experience.</p></div>
+      <div class="step"><span>03</span><h3>Development</h3><p>Building fast, responsive, and scalable websites.</p></div>
+      <div class="step"><span>04</span><h3>Launch</h3><p>Final testing, deployment, and support.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="section dark reveal">
+  <div class="container">
+    <h2>Pricing</h2>
+    <div class="grid">
+      <div class="card price">
+        <h3>Starter</h3>
+        <p class="amount">$99+</p>
+        <p>1-page website</p>
+        <p>Responsive design</p>
+        <p>Basic SEO</p>
+      </div>
+      <div class="card price featured">
+        <h3>Business</h3>
+        <p class="amount">$249+</p>
+        <p>Multi-page website</p>
+        <p>Custom design</p>
+        <p>Contact forms</p>
+        <p>SEO optimization</p>
+      </div>
+      <div class="card price">
+        <h3>Custom</h3>
+        <p class="amount">Quote</p>
+        <p>Web apps</p>
+        <p>E-commerce</p>
+        <p>Advanced features</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE FORM -->
+<section id="quote" class="section contact reveal">
+  <div class="container">
+    <h2>Request a Project Quote</h2>
+    <p class="section-desc">Answer these questions so we can prepare a detailed proposal for you.</p>
+    <form id="contact-form">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      <input type="text" name="company" placeholder="Company / Brand Name">
+      <select name="service" required>
+        <option value="">Select Service Needed</option>
+        <option>Business Website</option>
+        <option>Landing Page</option>
+        <option>E-Commerce</option>
+        <option>Web Application</option>
+      </select>
+      <select name="budget">
+        <option value="">Estimated Budget</option>
+        <option>$100 – $300</option>
+        <option>$300 – $800</option>
+        <option>$800+</option>
+      </select>
+      <select name="timeline">
+        <option value="">Preferred Timeline</option>
+        <option>ASAP</option>
+        <option>1–2 weeks</option>
+        <option>1 month+</option>
+      </select>
+      <select name="platform">
+        <option value="">Platform Preference (Optional)</option>
+        <option>WordPress</option>
+        <option>React / Next.js</option>
+        <option>Custom HTML/CSS/JS</option>
+        <option>Other</option>
+      </select>
+      <textarea name="message" placeholder="Describe your project, goals, and features" rows="5" required></textarea>
+      <input type="text" name="additional" placeholder="Any extra info or questions?">
+      <button type="submit">Submit Quote Request</button>
+    </form>
+    <p id="form-status"></p>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta" class="section reveal">
+  <div class="container">
+    <h2>Ready to Build Your Website?</h2>
+    <p>Take the first step to a professional website that drives results.</p><br><br><br><br>
+    <a href="#quote" class="cta">Request a Quote</a><br><br>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<!-- FOOTER -->
+<footer class="footer reveal">
+  <div class="container footer-container">
+    <div class="footer-brand">
+      <h2>City Fall Interactives</h2>
+      <p>Professional websites that drive growth and conversions.</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-column">
+        <h4>Services</h4>
+        <a href="#services">Websites</a>
+        <a href="#services">Landing Pages</a>
+        <a href="#services">E-Commerce</a>
+        <a href="#services">Web Apps</a>
+      </div>
+      <div class="footer-column">
+        <h4>Company</h4>
+        <a href="#why">About Us</a>
+        <a href="#process">Process</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#quote">Get a Quote</a>
+      </div>
+      <div class="footer-column">
+        <h4>Legal</h4>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+      <div class="footer-column">
+        <h4>Contact</h4>
+        <p>Email: <a href="mailto:cityfall.int@gmail.com">cityfall.int@gmail.com</a></p>
+        <p>Phone: +95 9958020381</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 City Fall Interactives. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
