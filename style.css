@@ -341,6 +341,17 @@ footer.footer {
 }
 
 /* ================================
+   HIDE CORNER BLOBS ON MOBILE
+================================ */
+@media (max-width: 768px) {
+  body::before,
+  body::after {
+    display: none;
+  }
+}
+
+
+/* ================================
    MOBILE
 ================================ */
 @media (max-width: 768px) {
@@ -364,5 +375,6 @@ footer.footer {
     display: flex;
   }
 }
+
 
 
