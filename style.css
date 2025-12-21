@@ -33,7 +33,7 @@ body::after {
   background: radial-gradient(
     circle at center,
     rgba(108, 99, 255, 0.35),
-    transparent 500%
+    transparent 100%
   );
   filter: blur(120px);
   z-index: -1;
@@ -364,3 +364,4 @@ footer.footer {
     display: flex;
   }
 }
+
